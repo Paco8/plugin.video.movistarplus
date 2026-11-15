@@ -7,13 +7,15 @@ _This addon is not officially commissioned/supported by Movistar. All product na
 
 ## Description
 Watch live channels, recordings and video on demand content from Movistarplus Spain in Kodi. Requires a subscription.
-This addon is compatible with Kodi 18, 19 and 20.
+This addon is compatible with Kodi 19 and above.
 
 ---
 
 ## Descripción
 Con este addon puedes ver los canales en directo, grabaciones, últimos 7 días y TV a la carta de Movistarplus España en Kodi. Es necesario estar abonado.
-El addon es compatible con Kodi 18, 19 y 20.
+El addon es compatible con Kodi 19 y superiores.
+
+**NOTA: NO ES POSIBLE VER LOS CANALES DEL FÚTBOL CON ESTE ADDON**
 
 ## Instalación
 ### Instalación manual
